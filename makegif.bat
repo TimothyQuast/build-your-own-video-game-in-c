@@ -1,0 +1,1 @@
+ffmpeg -ss 1 -t 6 -i capture.mp4 -vf "fps=15,scale=400:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=64:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=5:diff_mode=rectangle" -loop 0 recording.gif

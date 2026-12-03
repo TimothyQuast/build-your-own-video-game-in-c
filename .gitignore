@@ -6,3 +6,6 @@ main.c
 template/
 *.zig-cache/
 zig-out/
+venv/
+capture.mp4
+circle.py

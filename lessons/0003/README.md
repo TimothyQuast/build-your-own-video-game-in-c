@@ -109,6 +109,7 @@ draw `asteroid[0]` if it exists like so:
                 DrawRectangleV(asteroids[0].position, ASTEROID_SIZE, GRAY);
             }
             // // // // // // // // // // // // // // // // // // // // // // // // // //
+            DrawTriangle(jet.v3, jet.v2, jet.v1, BLUE);
 
         EndDrawing();
     }
@@ -260,7 +261,7 @@ if (!asteroids[i].exists) { // already exists
 }
 ```
 
-This will cause an asteroid to generate only if `r` less than or equal to 
+This will cause an asteroid to generate only if `r` is less than or equal to 
 `ASTEROID_GEN_COEFF`. If `r` is greater, the `return` statement will immediately
 exit the function. 
 
