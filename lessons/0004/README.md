@@ -60,7 +60,7 @@ set `jet_exploded` back to 0.
 ```c
 int jet_exploded = 0; // change this line
 ```
-How should we set `jet_exploded` to 1?
+How should we set `jet_exploded` to 1 in the game logic?
 
 ## Exploding the Jet
 To see if the jet exploded, we will use `CheckCollisionRecs` from raylib. 
