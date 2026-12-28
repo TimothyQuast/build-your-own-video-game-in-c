@@ -9,3 +9,5 @@ zig-out/
 venv/
 capture.mp4
 circle.py
+/solutions/
+
